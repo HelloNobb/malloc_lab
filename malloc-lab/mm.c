@@ -61,7 +61,7 @@ void *mm_malloc(size_t size)
     if (p == (void *)-1)
         return NULL;
     else
-    {
+    {////////
         *(size_t *)p = size;
         return (void *)((char *)p + SIZE_T_SIZE);
     }
