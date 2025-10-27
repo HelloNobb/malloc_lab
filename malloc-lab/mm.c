@@ -26,7 +26,7 @@ team_t team = {
     /* Team name */
     "ateam",
     /* First member's full name */
-    "Harry Bovik",
+    "Harry Bovikfffff",
     /* First member's email address */
     "bovik@cs.cmu.edu",
     /* Second member's full name (leave blank if none) */
@@ -61,7 +61,7 @@ void *mm_malloc(size_t size)
     if (p == (void *)-1)
         return NULL;
     else
-    {
+    { //gfg
         *(size_t *)p = size;
         return (void *)((char *)p + SIZE_T_SIZE);
     }
